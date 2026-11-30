@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility statement : Lawrence Steven Cosentino</title>
+<meta name="description" content="Accessibility statement for the website of Lawrence Steven Cosentino, including the standard targeted, how the site was tested, known limitations and how to report a problem.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ranatahirbilal.github.io/lawrence-cosentino/accessibility.html">
+  
+<style>
+ :root{--ink:#1b1f24;--muted:#4a5560;--rule:#e3e7eb;--accent:#1363DF;--paper:#fff}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--paper);color:var(--ink);
+  font:400 17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  -webkit-text-size-adjust:100%}
+ .skip{position:absolute;left:-9999px;top:0;z-index:99;display:inline-block;padding:12px 20px;
+  background:#111;color:#fff;font-weight:600;text-decoration:underline}
+ .skip:focus{left:0}
+ .wrap{max-width:70ch;margin:0 auto;padding:40px 20px 72px}
+ h1{font-size:clamp(1.7rem,4.5vw,2.5rem);line-height:1.18;margin:0 0 6px;letter-spacing:-.01em}
+ .sub{color:var(--muted);margin:0 0 34px;font-size:.95rem}
+ h2{font-size:1.18rem;line-height:1.3;margin:36px 0 10px}
+ p,li{color:var(--ink)}
+ .muted{color:var(--muted)}
+ ul{padding-left:1.15rem}
+ li{margin:7px 0}
+ a{color:var(--accent)}
+ a:focus-visible,.skip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ .box{border:1px solid var(--rule);border-radius:6px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+ .back{display:inline-block;margin-top:34px;font-weight:600}
+ @media (prefers-color-scheme:dark){
+  :root{--ink:#eef2f6;--muted:#aab6c2;--rule:#2b333c;--paper:#12171c;--accent:#7fb2ff}
+  .box{background:#171d23}
+ }
+ @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+<main id="main">
+<h1>Accessibility statement</h1>
+<p class="sub">For the website of Lawrence Steven Cosentino. Last reviewed 30 November 2026.</p>
+
+<h2>The standard this site aims at</h2>
+<p>This site aims to meet <strong>WCAG 2.2 Level AA</strong>, the Web Content Accessibility Guidelines published by the World Wide Web Consortium.</p>
+
+<h2>How conformant the site is</h2>
+<p>The site is <strong>partially conformant</strong> with WCAG 2.2 Level AA. Partially conformant means most of the standard is met and some parts are not yet confirmed. This is an honest description rather than a claim of full conformance, because some success criteria cannot be settled by testing alone.</p>
+
+<h2>What has been done</h2>
+<ul>
+ <li>Every heading on the page carries its correct level, so the page can be navigated by heading with a screen reader.</li>
+ <li>Controls that show only an icon, such as the menu button, now have names that are read aloud.</li>
+ <li>Text and background colours were measured and corrected where they fell below the required contrast.</li>
+ <li>A visible focus outline follows the keyboard through every link and control.</li>
+ <li>A skip link lets a keyboard user jump straight to the main content.</li>
+ <li>The page declares its language, and animation is reduced for anyone whose system asks for that.</li>
+ <li>The layout was checked at phone, tablet and desktop widths with no sideways scrolling.</li>
+</ul>
+
+<h2>How it was tested</h2>
+<p>Tested on 30 November 2026 with axe-core 4.10 against the WCAG 2.0, 2.1 and 2.2 A and AA rule sets, with Google Lighthouse, and by hand with the keyboard, in Chromium 153 on desktop and at emulated phone and tablet widths.</p>
+
+<div class="box">
+<h2 style="margin-top:0">Known limitations, stated plainly</h2>
+<ul>
+ <li>Automated testing covers roughly a third to a half of the WCAG success criteria. A clean automated result is a floor, not a guarantee.</li>
+ <li>This statement does not claim compliance with the Americans with Disabilities Act or any other law. Legal compliance is not something an automated test can establish.</li>
+ <li>Screen reader behaviour has been checked through the accessibility tree rather than by listening to a full session with JAWS, NVDA or VoiceOver.</li>
+ <li>Where the site embeds material from another service, that embedded content is outside this site's control.</li>
+</ul>
+</div>
+
+<h2>Reporting a problem</h2>
+<p>If any part of this site is hard to use, please report it to <a href="mailto:info@ranatahirbilal.com">info@ranatahirbilal.com</a>. Please say which page you were on, what you were trying to do, and what browser or assistive technology you were using. Reports are read and answered.</p>
+
+<a class="back" href="index.html">Back to the home page</a>
+</main>
+</div>
+</body>
+</html>

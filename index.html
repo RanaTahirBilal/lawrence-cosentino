@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
     <!-- Meta Tags -->
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
@@ -53,9 +51,30 @@
 <!-- No photograph of Lawrence Cosentino is published on any source that clears the sourcing rule,
      so this site carries none. Every picture is plant, machinery or place, with no person in any
      of them. A portrait drops into the about figure the day he supplies one. -->
+<style id="a11y-fixes">
+/* Accessibility, WCAG 2.2 AA. Added 2026-11-30. No layout or typography is changed by this block. */
+.a11y-skip{position:absolute;left:-9999px;top:0;z-index:100000;display:inline-block;
+ padding:12px 20px;background:#111;color:#fff;font:600 15px/1.2 system-ui,-apple-system,sans-serif;
+ text-decoration:underline;border-radius:0 0 4px 0}
+.a11y-skip:focus{left:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+summary:focus-visible,[tabindex]:focus-visible,[role="button"]:focus-visible{
+ outline-width:3px !important;outline-style:solid !important;outline-color:#1363DF !important;
+ outline-offset:2px !important;box-shadow:0 0 0 3px #1363DF !important}
+.side-menu a:focus-visible,.sidemenu_btn:focus-visible,.close_side_menu:focus-visible{
+ outline-width:3px !important;outline-style:solid !important;outline-color:#ffffff !important;
+ outline-offset:3px !important;box-shadow:0 0 0 3px #ffffff !important}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;
+ transition-duration:.001ms !important;scroll-behavior:auto !important}}
+
+/* measured colour corrections for this site */
+.banner-icons .text-white{color:#23262d !important}
+</style>
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="50">
+<body data-spy="scroll" data-target=".navbar" data-offset="50"><a class="a11y-skip" href="#home-banner">Skip to main content</a>
+
 
 <!-- Start Loader -->
 <div class="loader">
@@ -82,7 +101,7 @@
         <div class="container-fluid">
             <div class="row">
                 <div class="col-4 col-lg-4 d-flex align-items-center">
-                    <a href="javascript:void(0)" class="sidemenu_btn active link sidemenu_toggle">
+                    <a href="javascript:void(0)" class="sidemenu_btn active link sidemenu_toggle" aria-label="Open the menu" aria-expanded="false">
                         <span></span>
                         <span></span>
                         <span></span>
@@ -144,7 +163,7 @@
             </div>
         </div>
     </div>
-    <a id="close_side_menu" href="javascript:void(0);"></a>
+    <a id="close_side_menu" href="javascript:void(0);" aria-label="Close the menu"></a>
 </header>
 <!-- End Header -->
 
@@ -173,8 +192,8 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-12 col-md-10 col-lg-8 offset-md-1 offset-lg-2 heading-area text-center">
-                    <h4 class="main-font font-weight-bold text-white wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.2s">Risk Control, Equipment Breakdown</h4>
-                    <h2 class="alt-font text-white my-3 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.6s">Lawrence Steven Cosentino</h2>
+                    <h4 class="main-font font-weight-bold text-white wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.2s" data-a11y-id="0" role="presentation">Risk Control, Equipment Breakdown</h4>
+                    <h2 class="alt-font text-white my-3 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.6s" data-a11y-id="1" aria-level="1">Lawrence Steven Cosentino</h2>
                     <p class="text-white wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.8s" style="font-size:18px;max-width:38em;margin:0 auto">Boilers, electrical plant and rotating machinery, assessed before they fail.</p>
                     <a href="#about" class="scroll btn btn-medium btn-rounded btn-yellow text-capitalize mt-3 mb-5 mb-md-0 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="2s">The work<span></span></a>
                 </div>
@@ -189,28 +208,28 @@
     <div class="container">
         <div class="row">
             <div class="col-12 col-md-10 col-lg-8 offset-md-1 offset-lg-2 heading-area text-center wow zoomIn" data-wow-duration="1s" data-wow-delay=".1s">
-                <h2 class="heading">What a risk control consultant <span class="d-block">actually does</span></h2>
+                <h2 class="heading" data-a11y-id="2">What a risk control consultant <span class="d-block">actually does</span></h2>
             </div>
         </div>
         <div class="row justify-content-center">
             <div class="col-lg-4 col-md-6 mb-5 mb-lg-0 col-12 wow fadeInLeft about-media" data-wow-duration="1.5s" data-wow-delay="1s">
                 <div class="about-box mx-auto">
                     <span class="d-inline-block"><i class="fa fa-search"></i></span>
-                    <h5 class="main-font mt-25px mb-15px">Survey the plant</h5>
+                    <h5 class="main-font mt-25px mb-15px" data-a11y-id="3" aria-level="2">Survey the plant</h5>
                     <p>Boilers and pressure vessels, switchgear and transformers, motors, chillers and production machinery. Condition, maintenance history, and whether the practices around the machine match what the machine needs.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-5 mb-lg-0 col-12 wow fadeInUp about-media-green" data-wow-duration="1.5s" data-wow-delay="1.5s">
                 <div class="about-box mx-auto about-box-green">
                     <span class="d-inline-block"><i class="fa fa-cog"></i></span>
-                    <h5 class="main-font mt-25px mb-15px">Quantify the exposure</h5>
+                    <h5 class="main-font mt-25px mb-15px" data-a11y-id="4" aria-level="2">Quantify the exposure</h5>
                     <p>What breaks, what it costs to replace, how long the business stops while it is replaced, and which single failure takes the most out of the operation. The loss that matters is rarely the most expensive part.</p>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-5 mb-lg-0 col-12 wow fadeInRight about-media" data-wow-duration="1.5s" data-wow-delay="1s">
                 <div class="about-box mx-auto">
                     <span class="pro-step d-inline-block"><i class="fa fa-clipboard-list"></i></span>
-                    <h5 class="mt-25px mb-15px">Write it so it gets done</h5>
+                    <h5 class="mt-25px mb-15px" data-a11y-id="5" aria-level="2">Write it so it gets done</h5>
                     <p>Recommendations an engineer and an accountant can both act on, and the follow through that turns a report into a changed work practice rather than a filed document.</p>
                 </div>
             </div>
@@ -221,13 +240,13 @@
 
 
 <!-- Start About -->
-<section class="about overflow-hidden" >
+<section class="about overflow-hidden">
     <div class="container">
         <div class="row align-items-center">
             
             <div class="col-lg-6 pl-lg-5 mb-5 mb-lg-0 wow fadeInRight" data-wow-duration="1.5s" data-wow-delay="1s">
                 <figure class="about-image">
-                    <img src="web-agency/img/about-img.jpg" alt="Gloves, a brazing torch, an infrared thermometer and a steel rule on a workbench."/>
+                    <img src="web-agency/img/about-img.jpg" alt="Gloves, a brazing torch, an infrared thermometer and a steel rule on a workbench.">
                     <div>
                         <div class="curl"></div>
                     </div>
@@ -236,8 +255,8 @@
             </div>
             <div class="col-lg-6 pl-6">
                 <div class="main-title text-lg-left mb-0 wow fadeInUp" data-wow-delay="300ms">
-                    <h5 class="wow fadeInUp" data-wow-delay="300ms">Twenty years on the machinery side</h5>
-                    <h2 class="wow fadeInUp" data-wow-delay="400ms">From a submarine engine room to <span class="text-yellow js-rotating">equipment breakdown,risk control</span></h2>
+                    <h5 class="wow fadeInUp" data-wow-delay="300ms" data-a11y-id="6" aria-level="2">Twenty years on the machinery side</h5>
+                    <h2 class="wow fadeInUp" data-wow-delay="400ms" data-a11y-id="7">From a submarine engine room to <span class="text-yellow js-rotating">equipment breakdown,risk control</span></h2>
                     <p class="pb-4 wow fadeInUp" data-wow-delay="500ms">Lawrence Steven Cosentino has been a risk control consultant at Travelers since 2022, working in equipment breakdown. Before that he was a loss control specialist at Hartford Steam Boiler, where he was recognised in 2019 for exemplary integrity, a senior technician on the emergency response team at Global Foundries, and a maintenance supervisor at Gourmet Boutique. He served eight years in the United States Navy as a nuclear electrician, aboard the submarines USS Jacksonville and USS Missouri.</p>
 
                     <ul class="text-left wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1s">
@@ -263,7 +282,7 @@
         <div class="row text-center">
             <div class="col-12 col-md-10 col-lg-8 offset-md-1 offset-lg-2 wow zoomIn heading-area" data-wow-duration="1s" data-wow-delay=".1s">
                 <span class="sub-heading ">Plant of the kind an equipment breakdown survey covers</span>
-                <h3 class="heading text-center padding-bottom-half">The work, and the rooms it happens in</h3>
+                <h3 class="heading text-center padding-bottom-half" data-a11y-id="8" aria-level="2">The work, and the rooms it happens in</h3>
             </div>
         </div>
 
@@ -282,7 +301,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Switchgear</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="9" aria-level="2">Switchgear</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -297,7 +316,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Gauges</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="10" aria-level="3">Gauges</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -312,7 +331,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Thermal survey</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="11" aria-level="3">Thermal survey</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -327,7 +346,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Coupling</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="12" aria-level="3">Coupling</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -342,7 +361,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Plant corridor</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="13" aria-level="3">Plant corridor</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -357,7 +376,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Roof plant</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="14" aria-level="3">Roof plant</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -372,7 +391,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">Substation</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="15" aria-level="3">Substation</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -387,7 +406,7 @@
                             <div class="cbp-l-caption-alignCenter center-block">
                                 <div class="cbp-l-caption-body">
                                     <div class="plus"></div>
-                                    <h5 class="text-white mb-1">River at dawn</h5>
+                                    <h5 class="text-white mb-1" data-a11y-id="16" aria-level="3">River at dawn</h5>
                                     <p class="text-white">View larger</p>
                                 </div>
                             </div>
@@ -417,7 +436,7 @@
         <div class="row text-center mb-5">
             <div class="col-12 col-md-10 col-lg-8 offset-md-1 offset-lg-2 wow zoomIn heading-area" data-wow-duration="1s" data-wow-delay=".1s">
                 <span class="sub-heading text-white">Enquiries and referrals</span>
-                <h3 class="heading text-center text-green">Get in touch</h3>
+                <h3 class="heading text-center text-green" data-a11y-id="17" aria-level="2">Get in touch</h3>
             </div>
         </div>
 
@@ -481,8 +500,8 @@
         <div class="row align-items-center">
             <!--Text-->
             <div class="col-12 text-center mt-3">
-                <p class="company-about fadeIn" style="margin-bottom:6px">Lawrence Steven Cosentino &middot; Risk control consultant, equipment breakdown &middot; Ossining, New York</p>
-                <p class="company-about fadeIn" style="opacity:.6;font-size:12px;letter-spacing:.02em">made by <a href="https://ranatahirbilal.com" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">Rana Tahir Bilal</a></p>
+                <p class="company-about fadeIn" style="margin-bottom:6px">Lawrence Steven Cosentino · Risk control consultant, equipment breakdown · Ossining, New York</p>
+                <p class="company-about fadeIn" style="font-size:12px;letter-spacing:.02em;opacity:1;color:#3d4149">made by <a href="https://ranatahirbilal.com" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">Rana Tahir Bilal</a> <span aria-hidden="true">›</span> <a href="accessibility.html" style="color:#3d4149">Accessibility</a></p>
             </div>
         </div>
     </div>
@@ -504,5 +523,5 @@
 <script src="vendor/js/wow.min.js"></script>
 <!-- CUSTOM JS -->
 <script src="web-agency/js/script.js"></script>
-</body>
-</html>
+
+</body></html>
